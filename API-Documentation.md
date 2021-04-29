@@ -5,7 +5,7 @@ A logged in user can vote on question. The user can un-upvote as well.
 ### Routes
 * POST /api/question/:id/vote
 * DELETE /api/question/:id/vote
-"
+
 ## Votes for answers	
 A logged in user can vote on answers. The user can un-upvote as well.	
 ### Routes
