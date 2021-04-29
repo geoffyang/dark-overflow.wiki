@@ -1,0 +1,37 @@
+# User-facing routes
+## /signup
+### Sign up page
+This page displays a signup form.
+* GET /signup
+* POST /signup
+## /login
+### Sign in page
+This page displays a sign in form.
+* GET /signin
+* POST /signin
+## /
+### Landing page
+This page displays the ten most recent questions, their authors, and scores, as well as a navigation bar with login/signup or logout buttons and a search bar. Logged in users can upvote and downvote questions on this page. All users can search on this page.
+* GET /
+* POST /api/question/:id/vote
+* DELETE /api/question/:id/vote
+## /askquestion
+### Ask a question page
+This page displays a form to ask a question.
+* GET /askquestion
+* POST /askquestion
+## /searchresults
+### Search results page
+This page displays results of a search of the questions.
+* GET /searchresults
+* POST /searchresults
+## /question/:id
+### Search results page
+This page displays an individual question, its creator, its cumulative score, and all associated answers, as well as their creators and cumulative scores. It also displays a form for logged in users to answer questions. It will also display the site header with the login/signup or logout buttons and the search bar. This page also displays up and down vote buttons for the question itself and for each answer. Logged in users can vote on questions and answers. Votes will be added to the database and re-rendered on the page without a page refresh. Answers will be added to the page without a page refresh.
+* GET /question/:id
+* POST /question/:id/vote
+* DELETE /question/:id/vote
+* POST /answer/:id/vote
+* DELETE /answer/:id/vote
+* POST /answerquestion
+
