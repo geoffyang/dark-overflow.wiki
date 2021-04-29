@@ -19,7 +19,6 @@
 | id          | integer   | not null, primary key |
 | title       | string    | not null              |
 | text        | text      | not null              |
-| score       | integer   | not null              |
 | userId      | integer   | not null, foreign key |
 | categoryId  | integer   | not null, foreign key |
 | createdAt   | datetime  | not null              |
@@ -32,7 +31,6 @@
 |-------------|-----------|-----------------------|
 | id          | integer   | not null, primary key |
 | text        | text      | not null              |
-| score       | integer   | not null              |
 | questionId  | integer   | not null, foreign key |
 | userId      | integer   | not null, foreign key |
 | createdAt   | datetime  | not null              |
@@ -45,7 +43,6 @@
 |-------------|-----------|-----------------------|
 | id          | integer   | not null, primary key |
 | text        | text      | not null              |
-| score       | integer   | not null              |
 | answerId    | integer   | not null, foreign key |
 | userId      | integer   | not null, foreign key |
 | createdAt   | datetime  | not null              |
