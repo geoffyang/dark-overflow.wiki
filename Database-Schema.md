@@ -17,6 +17,7 @@
 | column name | data type | details               |
 |-------------|-----------|-----------------------|
 | id          | integer   | not null, primary key |
+| title       | string    | not null              |
 | text        | text      | not null              |
 | score       | integer   | not null              |
 | userId      | integer   | not null, foreign key |
