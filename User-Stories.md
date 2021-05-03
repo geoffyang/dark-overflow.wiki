@@ -3,6 +3,7 @@
 * As an unregistered user, I want to be able to register an account, so I can log in and make posts and comments. 
 * To sign up, I will be directed to the dedicated sign up page where a form will collect basic information - username, pass, email.
 ## Secure Sign In
+* I will be able to sign in using my username and password.
 * I will be directed to a dedicated sign-on page with a form. 
 * The password should be matched against a salted and hashed password on the user table.
 ## Failed sign in
