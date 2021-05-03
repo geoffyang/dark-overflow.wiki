@@ -1,5 +1,5 @@
 # User-facing routes
-## /signup
+## /user/signup
 ### Sign up page
 This page displays a signup form.
 * GET /signup
