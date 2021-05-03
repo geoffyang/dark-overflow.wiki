@@ -2,13 +2,13 @@
 ## /user/signup
 ### Sign up page
 This page displays a signup form.
-* GET /signup
-* POST /signup
-## /login
+* GET /user/signup
+* POST /user/signup
+## /user/login
 ### Sign in page
 This page displays a sign in form.
-* GET /signin
-* POST /signin
+* GET /user/signin
+* POST /user/signin
 ## /
 ### Landing page
 This page displays the ten most recent questions, their authors, and scores, as well as a navigation bar with login/signup or logout buttons and a search bar. Logged in users can upvote and downvote questions on this page. All users can search on this page.
