@@ -15,11 +15,11 @@ This page displays the ten most recent questions, their authors, and scores, as 
 * GET /
 * POST /question/:id/vote
 * DELETE /question/:id/vote
-## /askquestion
+## /askquestions
 ### Ask a question page
 This page displays a form to ask a question.
-* GET /askquestion
-* POST /askquestion
+* GET /askquestions
+* POST /askquestions
 ## /searchresults
 ### Search results page
 This page displays results of a search of the questions.
