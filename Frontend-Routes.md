@@ -28,10 +28,10 @@ This page displays results of a search of the questions.
 ## /question/:id
 ### Search results page
 This page displays an individual question, its creator, its cumulative score, and all associated answers, as well as their creators and cumulative scores. It also displays a form for logged in users to answer questions. It will also display the site header with the login/signup or logout buttons and the search bar. This page also displays up and down vote buttons for the question itself and for each answer. Logged in users can vote on questions and answers. Votes will be added to the database and re-rendered on the page without a page refresh. Answers will be added to the page without a page refresh.
-* GET /question/:id
-* POST /question/:id/vote
-* DELETE /question/:id/vote
-* POST /answer/:id/vote
-* DELETE /answer/:id/vote
+* GET /questions/:id
+* POST /questions/:id/vote
+* DELETE /questions/:id/vote
+* POST /answers/:id/vote
+* DELETE /answers/:id/vote
 * POST /answerquestion
 
