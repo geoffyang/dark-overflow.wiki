@@ -13,8 +13,8 @@ This page displays a sign in form.
 ### Landing page
 This page displays the ten most recent questions, their authors, and scores, as well as a navigation bar with login/signup or logout buttons and a search bar. Logged in users can upvote and downvote questions on this page. All users can search on this page.
 * GET /
-* POST /question/:id/vote
-* DELETE /question/:id/vote
+* POST /questions/:id/vote
+* DELETE /questions/:id/vote
 ## /askquestions
 ### Ask a question page
 This page displays a form to ask a question.
