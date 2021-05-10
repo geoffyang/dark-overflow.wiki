@@ -12,8 +12,13 @@ A logged in user can vote on answers. The user can un-upvote as well.
 * POST /api/answer/:id/vote
 * DELETE /api/answer/:id/vote
 
-## Answering a question	
-This is a form element that can post. This will trigger database updates and the DOM will re-render the div listing all the answers.	
+## Editing a question
+This is a form element that can edit a question if the user is authenticated as the creator. 
 ### Routes
-* POST /api/answer/:id
-* DELETE /api/answer/:id
+
+## Deleting an answer
+Users may delete their own answer from the question page.
+### Routes
+
+
+
